@@ -5,7 +5,7 @@
     "account_id": "2",
     "account_label": "帳戶 #2 (D2P2T6)",
     "currency": "USD",
-    "generated_at": "2026-12-02T00:48:27Z",
+    "generated_at": "2026-12-02T06:27:19Z",
     "trading_date": "2026-12-01",
     "dry_run": false,
     "strategy_status": "active",
@@ -4462,7 +4462,8 @@
       90568.38,
       92656.16,
       93999.03,
-      95231.03
+      95231.04
     ]
-  }
+  },
+  "stale_warning": "⚠️ 今日未更新（資料停在 2026-12-01，其他帳戶已更新到 2026-12-02）。可能執行失敗或券商金鑰問題——請查當日 Actions 執行紀錄。"
 }
