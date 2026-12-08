@@ -5,8 +5,8 @@
     "account_id": "6",
     "account_label": "sini",
     "currency": "TWD",
-    "generated_at": "2026-12-08T00:36:43Z",
-    "trading_date": "2026-12-07",
+    "generated_at": "2026-12-08T06:20:01Z",
+    "trading_date": "2026-12-08",
     "dry_run": false,
     "strategy_status": "active",
     "strategy_start_date": "2026-06-10",
@@ -20,21 +20,21 @@
     ]
   },
   "summary": {
-    "nav": 4280.0,
+    "nav": 4260.0,
     "cash": 0.0,
     "initial_nav": 4510.0,
     "inception_date": "2026-06-10",
-    "today_change": -350.0,
-    "today_change_pct": -7.5594,
-    "total_return": -230.0,
-    "total_return_pct": -5.0998,
-    "total_return_pct_twr": -5.0998,
+    "today_change": -20.0,
+    "today_change_pct": -0.4673,
+    "total_return": -250.0,
+    "total_return_pct": -5.5432,
+    "total_return_pct_twr": -5.5432,
     "net_contribution": 0.0,
     "total_deposited": 0.0,
     "total_withdrawn": 0.0,
-    "investment_gain": -230.0,
+    "investment_gain": -250.0,
     "ytd_return_pct": null,
-    "monthly_return_pct": -6.1404,
+    "monthly_return_pct": -6.5789,
     "max_drawdown_pct": -22.6306,
     "sharpe_ratio": null,
     "total_paused_days": 0,
@@ -72,9 +72,9 @@
       "symbol": "2330.TW",
       "qty": 2.0,
       "avg_entry_price": 2287.5,
-      "current_price": 2140.0,
-      "market_value": 4280.0,
-      "unrealized_pl": -312268.0,
+      "current_price": 2130.0,
+      "market_value": 4260.0,
+      "unrealized_pl": -332198.0,
       "unrealized_plpc": 0.0,
       "weight": 100.0,
       "in_portfolio": true
@@ -592,6 +592,10 @@
     {
       "date": "2026-12-07",
       "nav": 4280.0
+    },
+    {
+      "date": "2026-12-08",
+      "nav": 4260.0
     }
   ],
   "drawdown": {
@@ -723,7 +727,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "portfolio": [
       0.0,
@@ -853,7 +858,8 @@
       -11.7988,
       -10.6383,
       -10.4449,
-      -17.2147
+      -17.2147,
+      -17.6015
     ],
     "nasdaq": [
       0.0,
@@ -983,6 +989,7 @@
       -10.144,
       -10.5464,
       -10.2419,
+      -13.6731,
       -13.6731
     ],
     "sp500": [
@@ -1113,17 +1120,25 @@
       -5.3042,
       -5.3417,
       -5.2814,
+      -7.6276,
       -7.6276
     ]
   },
   "trade_log": [
     {
-      "date": "2026-12-07",
-      "nav": 4280.0,
+      "date": "2026-12-08",
+      "nav": 4260.0,
       "trades_count": 0,
       "portfolio": [
         "2330.TW"
       ],
+      "orders": []
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 4280.0,
+      "trades_count": 0,
+      "portfolio": [],
       "orders": []
     },
     {
@@ -2023,8 +2038,8 @@
       {
         "rank": 1,
         "symbol": "2330.TW",
-        "price": 2140.0,
-        "change_pct": -6.45,
+        "price": 2130.0,
+        "change_pct": -6.89,
         "market_cap_b": 100.0,
         "in_portfolio": true
       }
@@ -2032,8 +2047,8 @@
   },
   "events": [],
   "email": {
-    "subject": "[TECH10 #6] 2026-12-07 NAV 4,280 (-7.56%)",
-    "preheader": "帳戶 #6 · 2026-12-07 · NAV NT$4,280",
+    "subject": "[TECH10 #6] 2026-12-08 NAV 4,260 (-0.47%)",
+    "preheader": "帳戶 #6 · 2026-12-08 · NAV NT$4,260",
     "dashboard_url": "https://itemhsu.github.io/tech-rebalance-dashboard/mvp_dashboard.html?a=6",
     "sections_rendered": [
       "header",
@@ -2176,6 +2191,7 @@
       4595.15,
       4593.33,
       4596.26,
+      4482.41,
       4482.41
     ],
     "nasdaq": [
@@ -2306,6 +2322,7 @@
       4443.8,
       4423.9,
       4438.96,
+      4269.27,
       4269.27
     ]
   }
