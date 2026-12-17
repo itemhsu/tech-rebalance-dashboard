@@ -5,7 +5,7 @@
     "account_id": "3",
     "account_label": "帳戶 #3 (MOM-6m-T20 月度動能 · LIVE 真錢)",
     "currency": "USD",
-    "generated_at": "2026-12-16T21:34:23Z",
+    "generated_at": "2026-12-17T00:33:08Z",
     "trading_date": "2026-12-16",
     "dry_run": false,
     "strategy_status": "active",
@@ -1283,7 +1283,7 @@
       -9.6274,
       -10.6709,
       -11.8363,
-      -10.8052
+      null
     ]
   },
   "trade_log": [
@@ -4141,7 +4141,7 @@
       18918.43,
       18699.99,
       18456.03,
-      18671.88
+      null
     ],
     "nasdaq": [
       19820.37,
