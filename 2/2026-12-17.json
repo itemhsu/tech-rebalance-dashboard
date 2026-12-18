@@ -5,7 +5,7 @@
     "account_id": "2",
     "account_label": "帳戶 #2 (D2P2T6)",
     "currency": "USD",
-    "generated_at": "2026-12-18T00:33:33Z",
+    "generated_at": "2026-12-18T06:17:35Z",
     "trading_date": "2026-12-17",
     "dry_run": false,
     "strategy_status": "active",
@@ -4851,7 +4851,7 @@
       89504.52,
       88727.62,
       90041.15,
-      93772.34
+      93772.36
     ]
   }
 }
