@@ -5,8 +5,8 @@
     "account_id": "2",
     "account_label": "帳戶 #2 (D2P2T6)",
     "currency": "USD",
-    "generated_at": "2026-12-18T06:17:35Z",
-    "trading_date": "2026-12-17",
+    "generated_at": "2026-12-18T21:35:16Z",
+    "trading_date": "2026-12-18",
     "dry_run": false,
     "strategy_status": "active",
     "strategy_start_date": "2026-05-13",
@@ -20,21 +20,21 @@
     ]
   },
   "summary": {
-    "nav": 96880.48,
+    "nav": 98598.38,
     "cash": 27.47,
     "initial_nav": 101383.76,
     "inception_date": "2026-05-13",
-    "today_change": 2556.5,
-    "today_change_pct": 2.7103,
-    "total_return": -4503.28,
-    "total_return_pct": -4.4418,
-    "total_return_pct_twr": -4.4418,
+    "today_change": 1717.9,
+    "today_change_pct": 1.7732,
+    "total_return": -2785.38,
+    "total_return_pct": -2.7474,
+    "total_return_pct_twr": -2.7474,
     "net_contribution": 0.0,
     "total_deposited": 0.0,
     "total_withdrawn": 0.0,
-    "investment_gain": -4503.28,
+    "investment_gain": -2785.38,
     "ytd_return_pct": null,
-    "monthly_return_pct": -4.3691,
+    "monthly_return_pct": -2.6733,
     "max_drawdown_pct": -14.5175,
     "sharpe_ratio": null,
     "total_paused_days": 0,
@@ -82,110 +82,110 @@
       "symbol": "AAPL",
       "qty": 33.0,
       "avg_entry_price": 295.323939,
-      "current_price": 327.5923,
-      "market_value": 10810.55,
-      "unrealized_pl": 1064.86,
-      "unrealized_plpc": 10.926,
-      "weight": 11.1586,
+      "current_price": 337.63,
+      "market_value": 11141.79,
+      "unrealized_pl": 1396.1,
+      "unrealized_plpc": 14.325,
+      "weight": 11.3002,
       "in_portfolio": true
     },
     {
       "symbol": "META",
       "qty": 15.0,
       "avg_entry_price": 645.671333,
-      "current_price": 700.0,
-      "market_value": 10500.0,
-      "unrealized_pl": 814.93,
-      "unrealized_plpc": 8.414,
-      "weight": 10.8381,
+      "current_price": 712.75,
+      "market_value": 10691.25,
+      "unrealized_pl": 1006.18,
+      "unrealized_plpc": 10.389,
+      "weight": 10.8432,
       "in_portfolio": true
     },
     {
       "symbol": "RTX",
       "qty": 52.0,
       "avg_entry_price": 179.529361,
-      "current_price": 197.13,
-      "market_value": 10250.76,
-      "unrealized_pl": 915.23,
-      "unrealized_plpc": 9.804,
-      "weight": 10.5808,
-      "in_portfolio": true
-    },
-    {
-      "symbol": "JNJ",
-      "qty": 40.0,
-      "avg_entry_price": 228.291227,
-      "current_price": 253.5,
-      "market_value": 10140.0,
-      "unrealized_pl": 1008.35,
-      "unrealized_plpc": 11.042,
-      "weight": 10.4665,
+      "current_price": 201.0,
+      "market_value": 10452.0,
+      "unrealized_pl": 1116.47,
+      "unrealized_plpc": 11.959,
+      "weight": 10.6006,
       "in_portfolio": true
     },
     {
       "symbol": "AMZN",
       "qty": 39.0,
       "avg_entry_price": 262.587949,
-      "current_price": 259.5,
-      "market_value": 10120.5,
-      "unrealized_pl": -120.43,
-      "unrealized_plpc": -1.176,
-      "weight": 10.4464,
+      "current_price": 264.73,
+      "market_value": 10324.47,
+      "unrealized_pl": 83.54,
+      "unrealized_plpc": 0.816,
+      "weight": 10.4712,
       "in_portfolio": true
     },
     {
-      "symbol": "PFE",
-      "qty": 370.0,
-      "avg_entry_price": 25.996162,
-      "current_price": 26.07,
-      "market_value": 9645.9,
-      "unrealized_pl": 27.32,
-      "unrealized_plpc": 0.284,
-      "weight": 9.9565,
+      "symbol": "JNJ",
+      "qty": 40.0,
+      "avg_entry_price": 228.291227,
+      "current_price": 254.5,
+      "market_value": 10180.0,
+      "unrealized_pl": 1048.35,
+      "unrealized_plpc": 11.48,
+      "weight": 10.3247,
       "in_portfolio": true
     },
     {
       "symbol": "LMT",
       "qty": 16.0,
       "avg_entry_price": 514.304211,
-      "current_price": 582.65,
-      "market_value": 9322.4,
-      "unrealized_pl": 1093.53,
-      "unrealized_plpc": 13.289,
-      "weight": 9.6226,
+      "current_price": 601.16,
+      "market_value": 9618.56,
+      "unrealized_pl": 1389.69,
+      "unrealized_plpc": 16.888,
+      "weight": 9.7553,
       "in_portfolio": true
     },
     {
-      "symbol": "NVDA",
-      "qty": 64.0,
-      "avg_entry_price": 208.350313,
-      "current_price": 137.82,
-      "market_value": 8820.48,
-      "unrealized_pl": -4513.94,
-      "unrealized_plpc": -33.852,
-      "weight": 9.1045,
+      "symbol": "PFE",
+      "qty": 370.0,
+      "avg_entry_price": 25.996162,
+      "current_price": 25.84,
+      "market_value": 9560.8,
+      "unrealized_pl": -57.78,
+      "unrealized_plpc": -0.601,
+      "weight": 9.6967,
       "in_portfolio": true
     },
     {
       "symbol": "MSFT",
       "qty": 20.0,
       "avg_entry_price": 402.25,
-      "current_price": 439.4,
-      "market_value": 8788.0,
-      "unrealized_pl": 743.0,
-      "unrealized_plpc": 9.236,
-      "weight": 9.071,
+      "current_price": 451.35,
+      "market_value": 9027.0,
+      "unrealized_pl": 982.0,
+      "unrealized_plpc": 12.206,
+      "weight": 9.1553,
+      "in_portfolio": true
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 64.0,
+      "avg_entry_price": 208.350313,
+      "current_price": 140.63,
+      "market_value": 9000.32,
+      "unrealized_pl": -4334.1,
+      "unrealized_plpc": -32.503,
+      "weight": 9.1283,
       "in_portfolio": true
     },
     {
       "symbol": "AVGO",
       "qty": 22.0,
       "avg_entry_price": 356.759091,
-      "current_price": 384.35,
-      "market_value": 8455.7,
-      "unrealized_pl": 607.0,
-      "unrealized_plpc": 7.734,
-      "weight": 8.728,
+      "current_price": 389.76,
+      "market_value": 8574.72,
+      "unrealized_pl": 726.02,
+      "unrealized_plpc": 9.25,
+      "weight": 8.6966,
       "in_portfolio": true
     }
   ],
@@ -753,6 +753,10 @@
     {
       "date": "2026-12-17",
       "nav": 96880.48
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 98598.38
     }
   ],
   "drawdown": {
@@ -897,7 +901,8 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "portfolio": [
       0.0,
@@ -1040,7 +1045,8 @@
       -12.6617,
       -14.5175,
       -14.4453,
-      -12.1265
+      -12.1265,
+      -10.5683
     ],
     "nasdaq": [
       0.0,
@@ -1183,7 +1189,8 @@
       -15.5474,
       -16.2804,
       -15.041,
-      -11.5204
+      -11.5204,
+      -9.8247
     ],
     "sp500": [
       0.0,
@@ -1326,10 +1333,29 @@
       -10.6709,
       -11.8363,
       -10.8052,
-      -7.9593
+      -7.9593,
+      -6.6198
     ]
   },
   "trade_log": [
+    {
+      "date": "2026-12-18",
+      "nav": 98598.38,
+      "trades_count": 0,
+      "portfolio": [
+        "LMT",
+        "RTX",
+        "JNJ",
+        "PFE",
+        "AAPL",
+        "NVDA",
+        "MSFT",
+        "AMZN",
+        "META",
+        "AVGO"
+      ],
+      "orders": []
+    },
     {
       "date": "2026-12-17",
       "nav": 96880.48,
@@ -4549,8 +4575,8 @@
   },
   "events": [],
   "email": {
-    "subject": "[D2P2T6 #2] 2026-12-17 NAV $96,880 (+2.71%)",
-    "preheader": "帳戶 #2 · 2026-12-17 · NAV $96,880",
+    "subject": "[D2P2T6 #2] 2026-12-18 NAV $98,598 (+1.77%)",
+    "preheader": "帳戶 #2 · 2026-12-18 · NAV $98,598",
     "dashboard_url": "https://itemhsu.github.io/tech-rebalance-dashboard/mvp_dashboard.html?a=2",
     "sections_rendered": [
       "header",
@@ -4708,7 +4734,8 @@
       95123.48,
       93882.51,
       94980.48,
-      98011.0
+      98011.0,
+      99437.32
     ],
     "nasdaq": [
       101383.76,
@@ -4851,7 +4878,8 @@
       89504.52,
       88727.62,
       90041.15,
-      93772.36
+      93772.36,
+      95569.46
     ]
   }
 }
