@@ -5,7 +5,7 @@
     "account_id": "1",
     "account_label": "帳戶 #1 (TOP10 Daily)",
     "currency": "USD",
-    "generated_at": "2026-12-24T00:34:13Z",
+    "generated_at": "2026-12-24T06:18:49Z",
     "trading_date": "2026-12-23",
     "dry_run": false,
     "strategy_status": "active",
@@ -4813,7 +4813,7 @@
       98259.0,
       98768.69,
       97697.6,
-      98814.82
+      98814.81
     ]
   }
 }
