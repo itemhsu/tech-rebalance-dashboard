@@ -5,7 +5,7 @@
     "label": "加權指數",
     "color": "#94a3b8",
     "group": "benchmark",
-    "generated_at": "2027-01-01T07:36:13Z",
+    "generated_at": "2027-01-01T11:08:38Z",
     "order": 902,
     "enabled": true,
     "description": "^TWII（台灣加權股價指數）buy & hold 基準"
